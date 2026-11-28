@@ -1,0 +1,1 @@
+{ "name": "bracketry", "version": "1.0.0", "description": "Knockout brackets with proper seeding and byes, plus round-robin fixtures and standings.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8829" }, "license": "MIT" }
